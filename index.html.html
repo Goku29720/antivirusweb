@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Scanner Security</title>
+    <style>
+        body { 
+            background-color: #000; 
+            color: #0f0; 
+            font-family: 'Courier New', Courier, monospace; 
+            text-align: center; 
+            padding-top: 15%; 
+        }
+        .loading { font-size: 24px; animation: blink 1s infinite; }
+        @keyframes blink { 50% { opacity: 0; } }
+    </style>
+</head>
+<body>
+    <h1 id="status">Iniciando escaneo de seguridad...</h1>
+    <p class="loading">Limpiando virus...</p>
+
+    <script>
+        // Paso 1: Cambia el texto después de 2 segundos
+        setTimeout(function() {
+            document.getElementById("status").innerText = "Analizando archivos del sistema...";
+        }, 2000);
+
+        // Paso 2: Lanza la alerta de "peligro"
+        setTimeout(function() {
+            alert("¡ALERTA DE SEGURIDAD!\n\nTu dispositivo fue hackeado, agarrando archivos...");
+        }, 4000);
+
+        // Paso 3: Muestra el mensaje final
+        setTimeout(function() {
+            document.body.innerHTML = "<h1 style='color: red;'>OPERACIÓN HACKEO EXITOSA</h1><p>¿Te la creíste? ¡Es una broma de BlueDogX! ;)</p>";
+        }, 5000);
+    </script>
+</body>
+</html>
